@@ -25,7 +25,9 @@ Kehanäitajate arvutamine
 ## Kolmas iteratsioon:
 * Visuaalne pool
 * Toidujälgimise lisamine:
-** Kalorite, makrode lugemine
+* * Kalorid
+* * Makrod
+* * Päevaste eesmärkide täitmine
 
 
 
