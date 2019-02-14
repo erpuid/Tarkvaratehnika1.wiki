@@ -24,12 +24,16 @@ Kehanäitajate arvutamine
 
 ## Kolmas iteratsioon:
 * Visuaalne pool
-* Toidujälgimise lisamine:
-* * Kalorid
-* * Makrod
-* * Päevaste eesmärkide täitmine
+* Treeneri pool:
+* * Saab jälgida klientide trenne
+* * TODO: muu funktsionaalsus
 
-
+## Kasutajalood
+* Kasutajana saan sisestada treeninguandmeid
+* Kasutajana saan koostada endale trennikava
+* Kasutajana saan vaadata eelnevaid treeninguid
+* Kasutajana saan kalendri formaadis treeninguid vaadata
+* Treenerina saan vaadata oma klientide treeninguid
 
 
 
