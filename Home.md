@@ -12,18 +12,19 @@ Kehanäitajate arvutamine
 
 
 ## Esimene iteratsioon:
-* Kasutajate tegemine
+* Esialgne kujundus
 * Saab salvestada treeninguid
 * Eelmiste treeningute vaatamine
 
 
 ## Teine iteratsioon:
+* Spring Security
 * Kalendri kujul treeningute vaatamine ja lisamine
 * Treeningkava koostamine.
 * Eelmiste treeningute vaatamine.
 
 ## Kolmas iteratsioon:
-* Visuaalne pool
+* Lõplik kujunduse viimistlemine
 * Treeneri pool:
 * * Saab jälgida klientide trenne
 * * TODO: muu funktsionaalsus
