@@ -21,7 +21,7 @@ Kehanäitajate arvutamine
 * Spring Security
 * Kalendri kujul treeningute vaatamine ja lisamine
 * Treeningkava koostamine.
-* Eelmiste treeningute vaatamine.
+
 
 ## Kolmas iteratsioon:
 * Lõplik kujunduse viimistlemine
