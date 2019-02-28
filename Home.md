@@ -27,7 +27,8 @@ Kehanäitajate arvutamine
 * Lõplik kujunduse viimistlemine
 * Treeneri pool:
 * * Saab jälgida klientide trenne
-* * TODO: muu funktsionaalsus
+* * Saab kommenteerida
+* Harjutuste andmebaas koos videote ja lihasgruppidega(?)
 
 ## Kasutajalood
 * Kasutajana saan sisestada treeninguandmeid
