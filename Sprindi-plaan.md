@@ -1,1 +1,0 @@
-TODO sprindi plaan teha
