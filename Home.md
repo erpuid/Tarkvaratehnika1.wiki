@@ -36,7 +36,7 @@ Kehanäitajate arvutamine
 * Kasutajana saan koostada endale trennikava
 * Kasutajana saan vaadata eelnevaid treeninguid
 * Kasutajana saan kalendri formaadis treeninguid vaadata
-* Treenerina saan vaadata oma klientide treeninguid
+
 
 
 
