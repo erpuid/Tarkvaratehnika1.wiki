@@ -3,9 +3,9 @@
 Projektiks on teha fitness veebirakendus, mis aitab jälgida treenimist.
 Kasutaja saab koostada endale sobivaid treeningkavasid, sisse kanda treeninguid.
 
-Sisse kanda treeningud
-Treeningmalle koostada
-Kalendri rakendus, kus saab vaadata ja planeerida
+* Sisse kanda treeningud
+* Treeningmalle koostada
+* Kalendri rakendus, kus saab vaadata ja planeerida
 
 
 
