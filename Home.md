@@ -6,8 +6,7 @@ Kasutaja saab koostada endale sobivaid treeningkavasid, sisse kanda treeninguid.
 Sisse kanda treeningud
 Treeningmalle koostada
 Kalendri rakendus, kus saab vaadata ja planeerida
-Food tracking
-Kehanäitajate arvutamine
+
 
 
 
