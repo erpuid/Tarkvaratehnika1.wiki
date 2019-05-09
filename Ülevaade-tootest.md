@@ -2,7 +2,7 @@
 
 Link: http://www.fitnesstehnika.com.s3-website.eu-north-1.amazonaws.com/
 
-YourFitness on rakendus, mis aitab kasutajal salvestada ja jälgida treeninguid.
+YourFitness on rakendus, mis aitab kasutajal salvestada ja jälgida treeninguid. Rakendus on mõeldud nii algajatele kui ka kogenumatele jõusaalis treenijatele. 
 
 * Saab registreerida kasutaja
 * Vaadata olemasolevaid treeningplaane
