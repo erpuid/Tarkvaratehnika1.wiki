@@ -1,6 +1,6 @@
 # Toote ülevaade
 
-Link: http://www.fitnesstehnika.com.s3-website.eu-north-1.amazonaws.com/plans
+Link: http://www.fitnesstehnika.com.s3-website.eu-north-1.amazonaws.com/
 
 YourFitness on rakendus, mis aitab kasutajal salvestada ja jälgida treeninguid.
 
